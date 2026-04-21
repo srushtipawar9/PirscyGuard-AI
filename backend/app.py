@@ -18,8 +18,13 @@ import sys
 import threading
 import time
 
-sys.path.insert(0, '..')
-import models
+# Add parent directory to path to allow importing models and other modules
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+try:
+    import backend.models as models
+except ImportError:
+    import models
 
 SERVER_SECRET       = "PIRACYGUARD_SECRET_KEY_2024"
 LICENSE_EXPIRY_DAYS = 365

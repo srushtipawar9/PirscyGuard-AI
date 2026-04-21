@@ -18,6 +18,13 @@ sys.path.insert(0, str(project_root))
 print("🚀 Starting PiracyGuard AI System...")
 print("=" * 60)
 
+# Export app for Render/Cloud deployment
+try:
+    from backend.app import app
+except ImportError:
+    # This might happen during local script execution
+    app = None
+
 def verify_model():
     """Verify model files exist"""
     model_dir = project_root / "model"
