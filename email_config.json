@@ -1,0 +1,11 @@
+{
+  "smtp_server"  : "smtp.gmail.com",
+  "smtp_port"    : 587,
+  "sender_email" : "your_email@gmail.com",
+  "sender_password": "your_app_password",
+  "alert_email"  : "admin@yourcompany.com",
+  "alerts_enabled": true,
+  "alert_on_block"   : true,
+  "alert_on_restrict": true,
+  "alert_on_expiry"  : true
+}

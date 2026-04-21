@@ -1,0 +1,17 @@
+{
+  "feature_names": [
+    "cracked_file_detected",
+    "license_invalid",
+    "hardware_id_match",
+    "debugger_detected",
+    "multiple_instances",
+    "failed_activations",
+    "payment_verified"
+  ],
+  "n_features": 7,
+  "model_type": "RandomForestClassifier",
+  "scaler_type": "StandardScaler",
+  "accuracy": 100.0,
+  "version": "2.0",
+  "trained_at": "2026-03-16T11:45:41.506461"
+}

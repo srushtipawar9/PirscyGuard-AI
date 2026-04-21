@@ -1,0 +1,32 @@
+# Environments
+.env
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Databases
+*.db
+*.sqlite3
+piracyguard.db
+
+# Backup files
+*.bak
+
+# Temporary / Scratch 
+scratch/
+.pytest_cache/
+
+# Streamlit config (optional)
+# .streamlit/
+
+# IDE files
+.vscode/
+.idea/
