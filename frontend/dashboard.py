@@ -26,7 +26,7 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-BACKEND_URL  = "http://localhost:8000"
+BACKEND_URL  = "https://pirscyguard-ai.onrender.com"
 MODEL_PATH   = "model/piracy_model.pkl"
 SCALER_PATH  = "model/scaler.pkl"
 FEATURES_PATH= "model/features.json"

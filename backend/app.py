@@ -18,13 +18,21 @@ import sys
 import threading
 import time
 
-# Add parent directory to path to allow importing models and other modules
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import os
+import sys
+
+# Ensure the project root is in the python path for cloud deployment
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if BASE_DIR not in sys.path:
+    sys.path.insert(0, BASE_DIR)
 
 try:
-    import backend.models as models
+    from backend import models
 except ImportError:
-    import models
+    try:
+        import models
+    except ImportError:
+        import backend.models as models
 
 SERVER_SECRET       = "PIRACYGUARD_SECRET_KEY_2024"
 LICENSE_EXPIRY_DAYS = 365
